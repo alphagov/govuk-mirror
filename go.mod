@@ -5,7 +5,7 @@ go 1.26.10
 require (
 	github.com/antchfx/xmlquery v1.5.2
 	github.com/aws/aws-sdk-go-v2 v1.49.0
-	github.com/aws/aws-sdk-go-v2/config v1.33.26
+	github.com/aws/aws-sdk-go-v2/config v1.33.27
 	github.com/aws/aws-sdk-go-v2/service/athena v1.69.0
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.117.1
 	github.com/caarlos0/env/v9 v9.0.0
@@ -22,7 +22,7 @@ require (
 	github.com/antchfx/htmlquery v1.3.6 // indirect
 	github.com/antchfx/xpath v1.3.9 // indirect
 	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.29 // indirect
-	github.com/aws/aws-sdk-go-v2/credentials v1.21.7 // indirect
+	github.com/aws/aws-sdk-go-v2/credentials v1.21.8 // indirect
 	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.12 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.15 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.15 // indirect
@@ -34,7 +34,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/signin v1.14.3 // indirect
 	github.com/aws/aws-sdk-go-v2/service/sso v1.39.8 // indirect
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.44.8 // indirect
-	github.com/aws/aws-sdk-go-v2/service/sts v1.54.0 // indirect
+	github.com/aws/aws-sdk-go-v2/service/sts v1.55.0 // indirect
 	github.com/aws/smithy-go v1.28.11 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/bits-and-blooms/bitset v1.24.6 // indirect
