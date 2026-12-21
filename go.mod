@@ -6,7 +6,7 @@ require (
 	github.com/antchfx/xmlquery v1.5.2
 	github.com/aws/aws-sdk-go-v2 v1.49.1
 	github.com/aws/aws-sdk-go-v2/config v1.33.27
-	github.com/aws/aws-sdk-go-v2/service/athena v1.69.0
+	github.com/aws/aws-sdk-go-v2/service/athena v1.71.0
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.118.1
 	github.com/caarlos0/env/v9 v9.0.0
 	github.com/gocolly/colly/v2 v2.3.0

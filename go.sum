@@ -25,8 +25,8 @@ github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.16 h1:bWoYJYpid0zXdCRtVt
 github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.16/go.mod h1:LycSBK17P+QuhKrRYLk7RQckE8S7LzrVf7uPWQINoO8=
 github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.16 h1:LEhELbIU8qL81hDd0XZDVkD+VxFvJx7rusLpYQ57xtA=
 github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.16/go.mod h1:RYdbHbRBE+qDn85t+mNcuwXWXHC7WGisD8j078jnQ6Y=
-github.com/aws/aws-sdk-go-v2/service/athena v1.69.0 h1:OrMFgWmn/FXrPvzUrUFKZFUEbpXoXivkkDcOa/l3hNw=
-github.com/aws/aws-sdk-go-v2/service/athena v1.69.0/go.mod h1:+1aOs3l0TBiiUh4Tu0foUOxiuAyPpeO1GjDFJP8R2c8=
+github.com/aws/aws-sdk-go-v2/service/athena v1.71.0 h1:GnhBrLk1UD4+p3uixyaytm4W9CcxFdUln+zus+VIhpc=
+github.com/aws/aws-sdk-go-v2/service/athena v1.71.0/go.mod h1:3sEr7dDWbepyTi6xFO8e148PJ8530hUxICR9kix6wbA=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.28 h1:Bqcy3mjd+odq9I2eupgD+ICrIPVY3v4q+n6pulp4Ds0=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.28/go.mod h1:buocnz+pLwGovtCwIB8EMt8Rw1InFc7eyl9XlcYN+po=
 github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.17 h1:UC3RTm5SoUh4V9zTglVKTP5dJw2MMUuF3t1Bfb0YTGQ=
